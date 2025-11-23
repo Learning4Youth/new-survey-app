@@ -39,74 +39,59 @@ const staticData = {
   navMain: [
     {
       title: "Dashboard",
-      url: "#",
+      url: "/dashboard",
       icon: IconDashboard,
     },
     {
-      title: "Lifecycle",
-      url: "#",
+      title: "Surveys",
+      url: "/dashboard#surveys",
       icon: IconListDetails,
     },
     {
-      title: "Analytics",
-      url: "#",
-      icon: IconChartBar,
-    },
-    {
-      title: "Projects",
-      url: "#",
+      title: "Responses",
+      url: "/dashboard#responses",
       icon: IconFolder,
     },
     {
+      title: "AI Insights",
+      url: "/dashboard#insights",
+      icon: IconChartBar,
+    },
+    {
       title: "Team",
-      url: "#",
+      url: "/dashboard#team",
       icon: IconUsers,
     },
   ],
   navClouds: [
     {
-      title: "Capture",
+      title: "Builders",
       icon: IconCamera,
       isActive: true,
-      url: "#",
+      url: "/dashboard#builder",
       items: [
         {
-          title: "Active Proposals",
-          url: "#",
+          title: "New Survey",
+          url: "/dashboard#builder",
         },
         {
-          title: "Archived",
-          url: "#",
+          title: "Templates",
+          url: "/dashboard#templates",
         },
       ],
     },
     {
-      title: "Proposal",
-      icon: IconFileDescription,
-      url: "#",
-      items: [
-        {
-          title: "Active Proposals",
-          url: "#",
-        },
-        {
-          title: "Archived",
-          url: "#",
-        },
-      ],
-    },
-    {
-      title: "Prompts",
+      title: "AI Workbench",
       icon: IconFileAi,
-      url: "#",
+      url: "/dashboard#insights",
       items: [
         {
-          title: "Active Proposals",
-          url: "#",
+          title: "Insights",
+          url: "/dashboard#insights",
         },
         {
-          title: "Archived",
-          url: "#",
+          title: "Exports",
+          url: "/dashboard#responses",
         },
       ],
     },
@@ -114,34 +99,34 @@ const staticData = {
   navSecondary: [
     {
       title: "Settings",
-      url: "#",
+      url: "/dashboard#settings",
       icon: IconSettings,
     },
     {
       title: "Get Help",
-      url: "#",
+      url: "/dashboard#help",
       icon: IconHelp,
     },
     {
       title: "Search",
-      url: "#",
+      url: "/dashboard#search",
       icon: IconSearch,
     },
   ],
   documents: [
     {
       name: "Data Library",
-      url: "#",
+      url: "/dashboard#responses",
       icon: IconDatabase,
     },
     {
       name: "Reports",
-      url: "#",
+      url: "/dashboard#insights",
       icon: IconReport,
     },
     {
-      name: "Word Assistant",
-      url: "#",
+      name: "Docs",
+      url: "/dashboard#help",
       icon: IconFileWord,
     },
   ],
@@ -171,7 +156,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
             >
               <Link href="/">
                 <Image src="/codeguide-logo.png" alt="CodeGuide" width={32} height={32} className="rounded-lg" />
-                <span className="text-base font-semibold font-parkinsans">CodeGuide</span>
+                <span className="text-base font-semibold font-parkinsans">Survey IQ</span>
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>

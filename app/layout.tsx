@@ -19,9 +19,9 @@ const parkinsans = Parkinsans({
 });
 
 export const metadata: Metadata = {
-  title: "Codeguide Starter Fullstack",
+  title: "Survey Intelligence Platform",
   description:
-    "A modern Next.js starter with TypeScript, TailwindCSS, shadcn/ui, Better Auth, and Drizzle ORM",
+    "Create, publish, and analyze surveys with secure authentication, AI-powered insights, and responsive public forms.",
 };
 
 export default function RootLayout({
